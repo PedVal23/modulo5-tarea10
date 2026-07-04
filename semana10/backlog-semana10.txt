@@ -1,0 +1,15 @@
+[ALTA PRIORIDAD]
+Como ciudadano quiero registrar una incidencia con evidencia fotográfica 
+para dejar constancia clara del caso.
+
+[MEDIA PRIORIDAD]
+Como coordinador quiero recibir una alerta automática en Telegram para 
+revisar y asignar los nuevos reportes de inmediato.
+
+[MEDIA PRIORIDAD]
+Como miembro del equipo de veeduría quiero consultar los reportes según 
+su estado actual para hacerles un seguimiento ordenado.
+
+[BAJA PRIORIDAD]
+Como ciudadano quiero consultar el avance público de las incidencias para 
+verificar la transparencia de la solución comunitaria.

@@ -1,0 +1,21 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+- Registrar una incidencia con evidencia fotográfica (Historia del ciudadano).
+- Recibir una alerta automática en Telegram para revisar y asignar nuevos reportes 
+(Historia del coordinador).
+
+2. ¿Por qué son las más importantes?
+Porque constituyen el núcleo operativo y el valor fundamental del proyecto de veeduría. 
+Sin un mecanismo claro para que el ciudadano reporte con evidencias, no hay insumos para 
+trabajar; y sin una alerta inmediata al coordinador, se rompe el flujo de comunicación, 
+retrasando la atención comunitaria.
+
+3. ¿Qué significa para ti que una tarea esté "terminada"?
+Para mí, significa que la funcionalidad cumple con las expectativas del usuario final, 
+es completamente estable, no genera errores en el sistema y ha sido integrada formalmente 
+al flujo de trabajo del equipo sin dejar pendientes técnicos.
+
+Definición simple de "Terminado" (Criterios de Aceptación):
+- El código o flujo de automatización funciona correctamente sin caídas.
+- Fue probada la integración de extremo a extremo (ej. el formulario envía el reporte 
+y llega la alerta real a Telegram).
+- Quedó documentada internamente y guardada la versión final en el repositorio oficial.
